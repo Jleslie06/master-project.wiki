@@ -49,3 +49,59 @@ My draft proposal link:
 I have not started to write it yet. I would like to start after clarifying everything on Wed meeting. I will update my process on proposal every week.
 
 https://www.overleaf.com/8696491jkskmdxcfxzk#/30997764/
+
+
+
+
+--------------------------------------------03.22------------------------------------------
+Meeting on 3.22 
+ 
+Notes: 
+ 
+Programming language: PHP programming 
+Platform: WordPress 
+The modules can be divided into like 4 units, under each there is at least one quiz or case study or scenario a for each block. The study can be sequenced or randomly, but better step by step. Total learning time is about 10 hours (2 hours each) For each unit, there should be an introduction + 4 or 5 quiz + summary + feedback (maybe can send it to user’s email) 
+ 
+We need a login-in system (login interface design), save personal information for further study. Consider about privacy issues 
+Maybe no need to do the discussion board 
+For the quiz: pass all quizzes-> final quiz->pass (related to the login system). For each quiz, the questions can be selected randomly each time (4 or 5). Check the time (minimal like half hour to do a quiz for the purpose of improve learning experience) The learning can be returned and studied again. If there are too many mistakes -> restart 
+Users can search answers online so DESIGN important (like game is a good learning style) 
+Correct the mistakes otherwise users cannot continue—> then take users back to review the related knowledge -> for better learning outcomes 
+Evaluate (ECB, or questionnaires with the students (content (Erini part) + userability (my part) in 1 questionnaire) 
+Record everything by using plugin (eg. time using, track their study) 
+ 
+Plan for next week: 
+ 
+Think about ideas to improve, make the platform more user-friendly 
+Keep studying related and helpful plugins can be used in the project on WordPress 
+Learn from two sample proposals. Start writing proposal (finish the part of Background, Motivation, Time plan part) 
+ 
+ 
+--------------------------------------------03.29------------------------------------------
+
+In this week's meeting, we discussed how to write proposal. Details are as follows:
+4-5pages
+
+**Introduction and Background**: Introduction should be brief: develop a web-based educational platform that can be used as a preparation tool for students attending the Pulmonary Rehabilitation team for their placement; state existing problems: eg. they don’t have platform, only a list books to read, students may have different background...
+
+**Motivation**: interactive platform, help and support students, accessible eg. using browser can make study more convenient  (why, in methodology), easy to update materials(why, how)...
+
+**Related work**: study from other existing “E learning” platforms, eg. CourseRA, linda.com, Khan Academy …, STARS (what technology they use, their pros and cons) interactive scenario, multiple choices, videos (does it work for ours)
+google forms, Monkey surveys (do they help on our requirements acquiring)
+
+**Objective and Hypothesis**: easily maintainable and deployable, adapt an existing technology, to build an effectively E learning platform
+Hypothesis: The platform will be useful for addressing these objectives because of wordpress plugin suitable for assessments, materials, development the objective; useable for delivery...
+
+**Methodology**: (iteration process)
+Reqs gathering(functionality)->units.. 
+by using questionnaires for example(to be more specific, dont say speak with them in general) put some available options (eg. skype, interview…)
+discuss difference among existing E-learning platform
+wordpress (what existing and what missing)
+evaluate
+
+**Evaluation**: (Team+students+Erini’s data): final evaluation
+Risks: things you are not sure, show you are aware of the risks
+gan-chart (in parallel) 11 weeks in total
+**Reference**
+
+
