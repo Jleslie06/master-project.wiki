@@ -102,7 +102,7 @@ evaluate
 **Evaluation**: (Team+students+Erini’s data): final evaluation
 
 
-**Time plan**
+**Time plan**:
 Risks: things you are not sure, show you are aware of the risks
 gan-chart (in parallel) 11 weeks in total
 
