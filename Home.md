@@ -100,8 +100,12 @@ wordpress (what existing and what missing)
 evaluate
 
 **Evaluation**: (Team+students+Erini’s data): final evaluation
+
+
+**Time plan**
 Risks: things you are not sure, show you are aware of the risks
 gan-chart (in parallel) 11 weeks in total
+
 **Reference**
 
 Next week plan: finish draft and keep learning wordpress
