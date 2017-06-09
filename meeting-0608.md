@@ -2,7 +2,7 @@
 
     1. prepare the questionnaire (send the draft questionnaire before Monday): it should include the questions about modules and plugins interaction based on the initial meeting. Focus on the functional requirements. Be specific.
 
-    2. semi-structured interview (30 mins): start with open questions to get more ideas from Manos. I can give my suggestion and provide some options according the demo I tried.
+    2. semi-structured interview (30 mins): start with open questions to get more ideas from Manos. I can give my suggestion and provide some options according to the demo I tried.
 
 * Re-create stars website to try different plug-ins.
 
