@@ -8,6 +8,6 @@
 
     1. use standard theme with basic plugins (email which plugins I used, try more plug-ins)
 
-    2. try to find solutions of problems meet in the demo website (eg. stack overflow, plug-in review) and link the solution I find.
+    2. try to find solutions of problems met in the demo website (eg. stack overflow, plug-in review) and link the solution I find.
 
     3. for the broken plug-ins, try to deactivate them and remove them from the dictionary.
