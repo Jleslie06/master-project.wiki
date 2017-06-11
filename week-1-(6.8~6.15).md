@@ -1,6 +1,6 @@
 According to the material of the four units, I summarized the contents of each module and teaching methods they will use. Also, I summarized the quiz types Marons mentioned and what I think they are useful. 
 
-**Unit structure:** Introduction + learning goal + estimated time (first page) + contents of the unit + quiz 
+**Unit structure:** Introduction + learning goal + estimated time (first page) + contents of the unit + quiz + conclusion
 
 
 **Unit 1 Introduction**
