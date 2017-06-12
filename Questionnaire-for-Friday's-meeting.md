@@ -13,6 +13,10 @@
 
 (time limit, question types, random questions, grade, wrong answer explanation, back to the relevant knowledge points, continue to next unit only when answer all questions correctly?, feedback)
 
+maybe some follow-up questions: 
+
+Where the quiz should appear?  A small quiz to test after some relevant points of each module or only one quiz in each module or both? I prefer both because it will allow users answer wrongly in the small quiz and give a detailed explanation for helping better understanding. For the unit quiz, users have to answer like 80% questions correctly then they can continue to the next unit, otherwise, they need to study again.
+
 5.** Can you explain the differences and similarities by comparing our website with STARS?**
 (This question is for better understanding)
 
@@ -23,9 +27,7 @@
 maybe some follow-up questions: 
 **What do you think will be counted as “easy” for instructors to use? Do you have further examples of this?**
 
-Some specific questions:
 
-Where the quiz should appear?  A small quiz to test after some relevant points of each module or only one quiz in each module or both? I prefer both because it will allow users answer wrongly in the small quiz and give a detailed explanation for helping better understanding. For the unit quiz, users have to answer like 80% questions correctly then they can continue to the next unit, otherwise, they need to study again.
 
 
 
