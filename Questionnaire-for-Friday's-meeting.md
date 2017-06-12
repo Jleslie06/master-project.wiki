@@ -17,7 +17,7 @@ maybe some follow-up questions:
 
 Where the quiz should appear?  A small quiz to test after some relevant points of each module or only one quiz in each module or both? I prefer both because it will allow users answer wrongly in the small quiz and give a detailed explanation for helping better understanding. For the unit quiz, users have to answer like 80% questions correctly then they can continue to the next unit, otherwise, they need to study again.
 
-5.** Can you explain the differences and similarities by comparing our website with STARS?**
+5. **Can you explain the differences and similarities by comparing our website with STARS?**
 (This question is for better understanding)
 
 6. **Could you describe in as much detail as possible what instructors will use the website to do? **
