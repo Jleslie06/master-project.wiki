@@ -5,6 +5,8 @@
 (my question: 1. whether I need to build a “basic framework” according to the given units materials (learning points I summarized in wiki and sample quiz questions))
 
 2. **What kind of the interface will be better? (theme)**
+maybe some follow-up questions: 
+Can you give me some examples(websites) whose interface(themes) are good in our case? (sidebar, color, layout, menu...)
 
 3. **Could you tell me more about the functional requirements of the teaching material editor part(teaching content)?**  (my understanding: easy to add content, pic, video, easy to manage the layout.)
 (my suggestion: separate page for each point, click each point to show the description, pathway review)
