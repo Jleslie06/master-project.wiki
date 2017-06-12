@@ -20,7 +20,7 @@ Where the quiz should appear?  A small quiz to test after some relevant points o
 5. **Can you explain the differences and similarities by comparing our website with STARS?**
 (This question is for better understanding)
 
-6. **Could you describe in as much detail as possible what instructors will use the website to do? **
+6. **Could you describe in as much detail as possible what instructors will use the website to do?**
 (My understanding: create quiz, add course content including any media form: text, picture, video…, delete content, add or remove units)
 (My question: do I need to write a guide document to teach instructors how to use the website to manage the course?)
 
