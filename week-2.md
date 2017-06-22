@@ -1,0 +1,1 @@
+In this week, we have a meeting with Marons. After the meeting, I spent a lot of time to transcribing it. The draft transcription was sent supervisors by email. I need more time to correct it. And I installed the NVivo software on my laptop and started to learn how to use it. 
