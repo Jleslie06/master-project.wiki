@@ -16,8 +16,11 @@ of their priority. For example,
 * back-end plug-ins:
 
 1. Editing quizzes:
+
     1.1. adding t/f
+
     1.1.1 adding or modifying 
+
     1.1.2 removing 
 
 2. Editing case study
@@ -26,7 +29,7 @@ of their priority. For example,
 
 4. updating the back-end
 
-Also import the first meeting summary and make a context note for introduction and motivation chapter.
+Also import the first meeting summary to analyze and make a context note for introduction and motivation chapter.
 
 3. Have a look of the article to understand why do this. 
 4. For the requirements chapter, write description the first two stages of collecting the requirements (have a story, like how you did it, the problems you met, how you use the info for the information sheet…)
