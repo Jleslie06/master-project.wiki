@@ -5,13 +5,13 @@ In this week's meeting, we agreed on the following tasks, which are needed to be
 separate into chapters and sub-chapters + table for better comparison + use the article Cristina sent as a guide to classify the relevant types of interaction for the platform, and prioritize them 
 of their priority. For example,
 * front-end plug-ins:
-* * WP theme
-* * landing page
-* * front page
-* * certificate
-* * navigation(pathway review, remember things when you jump)
-* * recording progress (time, percentage, pages…to show where you are)
-* * quizzes (how you make the quiz, how it looks),   
+    * WP theme
+    * landing page
+    * front page
+    * certificate
+    * navigation(pathway review, remember things when you jump)
+    * recording progress (time, percentage, pages…to show where you are)
+    *  quizzes (how you make the quiz, how it looks),   
 
 * back-end plug-ins:
 1.Editing quizzes:
