@@ -10,4 +10,8 @@ And I have some **questions**:
 
 4. Details about the update stuff. Jacques mentioned there are two levels of update. I think one is the plug-ins update. What is the other one?
 
+5. As what we have discussed in the last meeting, it would be good to use the article Cristina sent to me to classify the interaction of the platform. As you know, the possible interaction would only the types of quizzes (multiple choice, T/F, case study). Do you think it is necessary to classify them in deeper level?
+
+6. For the WordPress theme sub-chapter, I think the landing page and home page should be included in the theme chapter. I mean theme is the parent chapter and landing page and home page should be children chapters under it.
+
 I also explored a lot of plug-ins to compare and make the plug-ins review document. I have not finished it because I am trying to explore as more as possible and then choose some best ones to be written into the document. Then I can provide the best options to Maons in the next meeting. 
