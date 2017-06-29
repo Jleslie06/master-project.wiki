@@ -14,6 +14,4 @@ And I have some **questions**:
 
 6. For the WordPress theme sub-chapter, I think the landing page and home page should be included in the theme chapter. I mean theme is the parent chapter and landing page and home page should be children chapters under it.
 
-7. I have a question about that whether the plugin review is only used for providing a overview to our users. Because each plug-in has a lot of different features. If I need to cover all of them, it will take a long pages. However, if it is only for give users some general ideas, I would not include all possible screenshots for example in the document. Instead, in my dissertation,  I will explain the plug-in I chose in more details.
-
-I also explored a lot of plug-ins to compare and make the plug-ins review document. I have not finished it because I am trying to explore as more as possible and then choose some best ones to be written into the document. Then I can provide the best options to Maons in the next meeting. 
+7. I have a question about that whether the plugin review is only used for providing an overview to our users. Because each plug-in has a lot of different features. If I need to cover all of them, it will take long pages. However, if it is only for give users some general ideas and help them to make choices or use the document to ask them whether this is what you want, I would not include all possible screenshots in the document. Instead, in my dissertation, I will explain the plug-ins I choose in more details.
