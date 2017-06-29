@@ -1,6 +1,8 @@
 In this week,
 I used NVivo to analyze the data gathered from the interviews with Manos. Followed the methodology of thematic analysis, I concluded the user requirements for the project in a document. There are some things are still not clear or did not give an answer from the previous interview, so I marked these in yellow. After this week's meeting, I may make some changes on the requirement documents according to supervisors' advices.
 
+I also explored a lot of plug-ins to compare and make the plug-ins review document. But sorry I have not finished it because looking for good plug-ins and trying all interesting features of them takes a lot of time. I will keep doing it in the next week so we can discuss it before the meeting with Maros in the next week.
+
 And I have some **questions**:
 1. The requirements for the back-end are most likely the nonfunctional requirements. Do I need to classify the functional requirements and nonfunctional requirements? Or just make it as front-end and back-end?
 
