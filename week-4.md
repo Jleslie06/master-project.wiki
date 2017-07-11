@@ -1,0 +1,1 @@
+In this week, I prepared a questionnaire for the students of the team and completed the plugins review document.
