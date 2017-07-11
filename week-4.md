@@ -1,1 +1,1 @@
-In this week, I prepared a questionnaire for the students of the team and completed the plugins review document.
+In this week, I prepared a questionnaire for the students of the team and completed the plugins review document. In addition, I have tried a lot of plugins and created another demo, which I think is better than the demo I showed in the first week.
